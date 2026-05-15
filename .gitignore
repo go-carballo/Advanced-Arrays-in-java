@@ -1,3 +1,15 @@
 # Local Pi runtime state
 .atl/
 .pi/
+
+# Java build outputs
+out/
+*.class
+
+# IntelliJ local/generated files
+*.iml
+**/.idea/workspace.xml
+**/.idea/git_toolbox_prj.xml
+
+# Local scratch/context files
+context.md
